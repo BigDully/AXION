@@ -1,6 +1,6 @@
 {
-  "round": 3,
-  "best_val": 1.4535,
+  "round": 4,
+  "best_val": 1.4059,
   "stale": 0,
   "wd": 0.1,
   "lr": 0.0005,

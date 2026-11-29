@@ -1,0 +1,63 @@
+# soup.yaml — ÉTAPE 1 : pré-entraînement continu (task: pretrain)
+# Lancer :  soup train --config soup.yaml
+#
+# Corpus attendu : ./data/corpus.jsonl, une ligne = {"text": "<code ou page web brute>"}
+# Pour garder les tokens agents, inclure <|file_path|>, <|code_block|>... dans le texte.
+#
+# NB : les noms de champs viennent de la doc de Soup (config/schema.py = source de vérité).
+# Soup rejette les clés inconnues : en cas d'erreur de chargement, corrigez la clé indiquée.
+
+base: ./mon-modele-dev-base
+task: pretrain
+
+data:
+  train: ./data/corpus.jsonl
+  format: plaintext
+  max_length: 4096        # monter à 8192/16384 si la VRAM le permet
+  val_split: 0.02
+
+training:
+  epochs: 1
+  lr: 2e-4                # LoRA : lr élevé. Pour un modèle aléatoire, voir la note en bas.
+  batch_size: auto
+  quantization: none      # modèle petit : pas de QLoRA 4bit (qualité). Mettre 4bit pour 1B/3B sur GPU modeste.
+  lora:
+    r: 128
+    alpha: 256
+
+  # Layer Streaming (BETA, mono-processus) — décommenter pour les gros modèles / peu de VRAM :
+  # stream_layers: true
+  # stream_source: auto
+  # stream_buffers: 2
+
+output: ./output-pretrain
+
+# ---------------------------------------------------------------------------------------
+# ÉTAPE 2 : SFT ChatML -> enregistrer ce bloc dans soup-sft.yaml puis `soup train --config soup-sft.yaml`
+# (à lancer APRÈS l'étape 1, avec le modèle fusionné/exporté de l'étape 1 comme `base`)
+#
+# base: ./output-pretrain-merged   # modèle complet (adaptateur fusionné), pas l'adaptateur seul
+# task: sft
+#
+# data:
+#   train: ./data/sft.jsonl        # {"messages":[{"role":"user","content":"..."},{"role":"assistant","content":"..."}]}
+#   format: chatml
+#   val_split: 0.05
+#   max_length: 8192
+#
+# training:
+#   epochs: 3
+#   lr: 2e-5
+#   batch_size: auto
+#   quantization: 4bit
+#   lora:
+#     r: 64
+#     alpha: 16
+#
+# output: ./output-sft
+#
+# ---------------------------------------------------------------------------------------
+# NOTE IMPORTANTE : ./mon-modele-dev-base a des poids ALÉATOIRES. Un pré-entraînement LoRA
+# (le mode de `task: pretrain` de Soup) n'apprend presque rien sur un modèle aléatoire : il faut
+# d'abord un pré-entraînement complet (milliards de tokens) avec un autre outil (Trainer HF,
+# torchtitan, nanotron...). Ce dossier est un point de départ architectural valide.

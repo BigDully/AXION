@@ -1,0 +1,179 @@
+{
+  "python": {
+    "docs": 121594,
+    "mb": 798.4,
+    "holdout_docs": 120
+  },
+  "javascript": {
+    "docs": 139630,
+    "mb": 614.1,
+    "holdout_docs": 120
+  },
+  "typescript": {
+    "docs": 88272,
+    "mb": 368.5,
+    "holdout_docs": 120
+  },
+  "html": {
+    "docs": 44920,
+    "mb": 368.5,
+    "holdout_docs": 120
+  },
+  "css": {
+    "docs": 24826,
+    "mb": 153.5,
+    "holdout_docs": 120
+  },
+  "websight": {
+    "docs": 92194,
+    "mb": 133.7,
+    "holdout_docs": 120
+  },
+  "java": {
+    "docs": 104387,
+    "mb": 552.7,
+    "holdout_docs": 120
+  },
+  "c": {
+    "docs": 68948,
+    "mb": 429.9,
+    "holdout_docs": 120
+  },
+  "cpp": {
+    "docs": 57294,
+    "mb": 491.3,
+    "holdout_docs": 120
+  },
+  "csharp": {
+    "docs": 70712,
+    "mb": 307.1,
+    "holdout_docs": 120
+  },
+  "go": {
+    "docs": 37532,
+    "mb": 214.9,
+    "holdout_docs": 120
+  },
+  "rust": {
+    "docs": 23826,
+    "mb": 153.5,
+    "holdout_docs": 120
+  },
+  "php": {
+    "docs": 78336,
+    "mb": 307.1,
+    "holdout_docs": 120
+  },
+  "ruby": {
+    "docs": 60687,
+    "mb": 153.6,
+    "holdout_docs": 120
+  },
+  "shell": {
+    "docs": 53408,
+    "mb": 122.8,
+    "holdout_docs": 120
+  },
+  "sql": {
+    "docs": 26318,
+    "mb": 121.3,
+    "holdout_docs": 120
+  },
+  "scala": {
+    "docs": 14795,
+    "mb": 73.7,
+    "holdout_docs": 120
+  },
+  "haskell": {
+    "docs": 11356,
+    "mb": 61.4,
+    "holdout_docs": 120
+  },
+  "lua": {
+    "docs": 9101,
+    "mb": 49.1,
+    "holdout_docs": 120
+  },
+  "perl": {
+    "docs": 7943,
+    "mb": 49.1,
+    "holdout_docs": 120
+  },
+  "julia": {
+    "docs": 5153,
+    "mb": 23.6,
+    "holdout_docs": 120
+  },
+  "powershell": {
+    "docs": 5167,
+    "mb": 24.6,
+    "holdout_docs": 120
+  },
+  "visualbasic": {
+    "docs": 2674,
+    "mb": 24.6,
+    "holdout_docs": 120
+  },
+  "fortran": {
+    "docs": 2725,
+    "mb": 24.6,
+    "holdout_docs": 120
+  },
+  "assembly": {
+    "docs": 2838,
+    "mb": 20.6,
+    "holdout_docs": 120
+  },
+  "batchfile": {
+    "docs": 7346,
+    "mb": 16.9,
+    "holdout_docs": 120
+  },
+  "build": {
+    "docs": 28496,
+    "mb": 61.4,
+    "holdout_docs": 120
+  },
+  "markdown": {
+    "docs": 67825,
+    "mb": 215.0,
+    "holdout_docs": 120
+  },
+  "tex": {
+    "docs": 4750,
+    "mb": 30.7,
+    "holdout_docs": 120
+  },
+  "total_mb": 5966.2,
+  "share_pct": {
+    "python": 13.4,
+    "javascript": 10.3,
+    "typescript": 6.2,
+    "html": 6.2,
+    "css": 2.6,
+    "websight": 2.2,
+    "java": 9.3,
+    "c": 7.2,
+    "cpp": 8.2,
+    "csharp": 5.1,
+    "go": 3.6,
+    "rust": 2.6,
+    "php": 5.1,
+    "ruby": 2.6,
+    "shell": 2.1,
+    "sql": 2.0,
+    "scala": 1.2,
+    "haskell": 1.0,
+    "lua": 0.8,
+    "perl": 0.8,
+    "julia": 0.4,
+    "powershell": 0.4,
+    "visualbasic": 0.4,
+    "fortran": 0.4,
+    "assembly": 0.3,
+    "batchfile": 0.3,
+    "build": 1.0,
+    "markdown": 3.6,
+    "tex": 0.5
+  }
+}

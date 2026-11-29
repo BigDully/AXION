@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/
+runs/
+runs_old_failed/
+backups/
+logs/
+mon-modele-*/
+output-*/
+*.safetensors
+*.bin
+*.pt
+.claude/

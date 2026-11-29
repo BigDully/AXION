@@ -1,0 +1,205 @@
+{
+  "val_loss": 1.4021775785320998,
+  "val_ppl": 4.064040104789937,
+  "val_acc": 0.7115127829343755,
+  "val_tokens": 245640,
+  "bench": {
+    "pass@1": 0.1125,
+    "pass@any": 0.3,
+    "syntax_ok": 0.875,
+    "samples": 80
+  },
+  "holdout": {
+    "langages": {
+      "assembly": {
+        "loss": 1.2244,
+        "ppl": 3.402,
+        "acc": 0.7551,
+        "tokens": 49128
+      },
+      "batchfile": {
+        "loss": 1.5077,
+        "ppl": 4.516,
+        "acc": 0.7285,
+        "tokens": 49128
+      },
+      "build": {
+        "loss": 1.8228,
+        "ppl": 6.189,
+        "acc": 0.6492,
+        "tokens": 49128
+      },
+      "c": {
+        "loss": 1.5875,
+        "ppl": 4.892,
+        "acc": 0.6826,
+        "tokens": 49128
+      },
+      "cpp": {
+        "loss": 1.358,
+        "ppl": 3.888,
+        "acc": 0.717,
+        "tokens": 49128
+      },
+      "csharp": {
+        "loss": 1.1768,
+        "ppl": 3.244,
+        "acc": 0.7592,
+        "tokens": 49128
+      },
+      "css": {
+        "loss": 1.0372,
+        "ppl": 2.821,
+        "acc": 0.7508,
+        "tokens": 49128
+      },
+      "fortran": {
+        "loss": 1.5913,
+        "ppl": 4.91,
+        "acc": 0.671,
+        "tokens": 49128
+      },
+      "go": {
+        "loss": 1.3083,
+        "ppl": 3.7,
+        "acc": 0.7287,
+        "tokens": 49128
+      },
+      "haskell": {
+        "loss": 1.8392,
+        "ppl": 6.292,
+        "acc": 0.6398,
+        "tokens": 49128
+      },
+      "html": {
+        "loss": 0.8527,
+        "ppl": 2.346,
+        "acc": 0.8148,
+        "tokens": 49128
+      },
+      "java": {
+        "loss": 1.2184,
+        "ppl": 3.382,
+        "acc": 0.7493,
+        "tokens": 49128
+      },
+      "javascript": {
+        "loss": 1.6031,
+        "ppl": 4.969,
+        "acc": 0.6715,
+        "tokens": 49128
+      },
+      "julia": {
+        "loss": 1.7844,
+        "ppl": 5.956,
+        "acc": 0.6581,
+        "tokens": 49128
+      },
+      "lua": {
+        "loss": 1.578,
+        "ppl": 4.845,
+        "acc": 0.6878,
+        "tokens": 49128
+      },
+      "markdown": {
+        "loss": 2.4986,
+        "ppl": 12.166,
+        "acc": 0.5194,
+        "tokens": 49128
+      },
+      "perl": {
+        "loss": 1.5912,
+        "ppl": 4.91,
+        "acc": 0.6759,
+        "tokens": 49128
+      },
+      "php": {
+        "loss": 0.9293,
+        "ppl": 2.533,
+        "acc": 0.806,
+        "tokens": 49128
+      },
+      "powershell": {
+        "loss": 1.5876,
+        "ppl": 4.892,
+        "acc": 0.6904,
+        "tokens": 49128
+      },
+      "python": {
+        "loss": 1.5552,
+        "ppl": 4.736,
+        "acc": 0.6859,
+        "tokens": 49128
+      },
+      "ruby": {
+        "loss": 1.5015,
+        "ppl": 4.489,
+        "acc": 0.6968,
+        "tokens": 49128
+      },
+      "rust": {
+        "loss": 1.3369,
+        "ppl": 3.807,
+        "acc": 0.7206,
+        "tokens": 49128
+      },
+      "scala": {
+        "loss": 1.6969,
+        "ppl": 5.457,
+        "acc": 0.6644,
+        "tokens": 49128
+      },
+      "shell": {
+        "loss": 1.77,
+        "ppl": 5.871,
+        "acc": 0.657,
+        "tokens": 49128
+      },
+      "sql": {
+        "loss": 1.3009,
+        "ppl": 3.673,
+        "acc": 0.7413,
+        "tokens": 49128
+      },
+      "tex": {
+        "loss": 1.491,
+        "ppl": 4.441,
+        "acc": 0.6496,
+        "tokens": 49128
+      },
+      "typescript": {
+        "loss": 1.4545,
+        "ppl": 4.282,
+        "acc": 0.7009,
+        "tokens": 49128
+      },
+      "visualbasic": {
+        "loss": 1.1691,
+        "ppl": 3.219,
+        "acc": 0.7641,
+        "tokens": 49128
+      },
+      "websight": {
+        "loss": 0.7782,
+        "ppl": 2.178,
+        "acc": 0.8137,
+        "tokens": 40940
+      }
+    },
+    "macro_loss": 1.4535,
+    "macro_ppl": 4.278
+  },
+  "bench_js": {
+    "pass@1": 0.1,
+    "pass@any": 0.2,
+    "syntax_ok": 0.8625,
+    "samples": 80
+  },
+  "selfplay": {
+    "train_pass@1": 0.78125,
+    "verified": 158,
+    "reference": 0,
+    "added": 59,
+    "total_docs": 234
+  }
+}

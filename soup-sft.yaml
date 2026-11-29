@@ -1,0 +1,29 @@
+# soup-sft.yaml — ÉTAPE 2 : fine-tuning SFT au format ChatML
+# Lancer :  soup train --config soup-sft.yaml
+# `base` : remplacer par le modèle issu de l'étape 1 une fois fusionné
+#          (soup merge ... -> ex: ./output-pretrain-merged). Tant que le pretrain n'est
+#          pas fait, on part du modèle de base pour pouvoir tester la chaîne.
+base: ./mon-modele-dev-base
+task: sft
+
+data:
+  train: ./data/sft.jsonl     # {"messages":[{"role":"user","content":"..."},{"role":"assistant","content":"..."}]}
+  format: chatml
+  val_split: 0.05
+  max_length: 4096
+
+training:
+  epochs: 3
+  lr: 2e-5
+  batch_size: auto
+  quantization: none          # mettre 4bit (QLoRA) pour 1B/3B sur GPU modeste
+  lora:
+    r: 64
+    alpha: 16
+
+  # Layer Streaming (BETA) :
+  # stream_layers: true
+  # stream_source: auto
+  # stream_buffers: 2
+
+output: ./output-sft
